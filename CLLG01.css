@@ -1,0 +1,62 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Outfit&display=swap');*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: hsl(0, 0%, 8%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+}
+.card{
+    background-color: hsl(0, 0%, 12%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 15px;
+    padding: 20px;
+} 
+.card img{
+    border-radius: 100px;
+    width: 50px;
+    height: 50px;
+    margin: 20px;
+}
+.card h2{
+    color: white;
+    margin-bottom: 5px;
+}
+.location{
+    color: hsl(75, 94%, 57%);
+    font-size: 13px;
+}
+.details{
+    color: hsl(0, 0%, 100%);
+    margin: 10px;
+    font-size: 10px;
+}
+.list li{
+    background-color: hsl(0, 0%, 20%);
+    color: white;
+    list-style: none;
+    width: 210px;
+    padding: 10px;
+    text-align: center;
+    border-radius: 7px;
+}
+.list{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.list li:hover{
+    background-color: hsl(75, 94%, 57%);
+    color: black;
+}
